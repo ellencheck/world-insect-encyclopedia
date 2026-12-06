@@ -1,37 +1,28 @@
-# World Insect Encyclopedia
+# World Nature Field Encyclopedia
 
-A responsive, multilingual field-guide website built with HTML, CSS and vanilla JavaScript.
+A multilingual educational field guide for young naturalists, built with HTML, CSS and vanilla JavaScript.
 
-## Features
+## Current catalogue
+The starter catalogue includes insects, arachnids, myriapods and a terrestrial isopod. Each record includes common names in Russian, Italian and English, a scientific name, activity pattern, habitat, diet, population notes, an educational fact and related taxa.
 
-- Search species by common name, scientific name, order, habitat or diet.
-- Filter insects by activity: daytime, nighttime, twilight and variable.
-- Common names in Russian, Italian and English, plus the scientific Latin name.
-- Habitat and diet summaries in the starter catalogue.
-- Species photographs discovered through the Wikimedia Commons API. Each photograph links to its Commons source page and displays available author and license information.
-- Responsive layout for desktop and mobile.
+## Browse
+- Search across names, scientific names, orders and descriptions.
+- Filter by arthropod group and daily activity.
+- Sort alphabetically by Russian, Italian, English or scientific name.
+- Species photographs are discovered from Wikimedia Commons at runtime. Photo links lead to the source file page and show available author/license information.
 
-## Run locally
-
-Open `index.html` through a local development server. The catalogue is loaded from `insects.json`; image search uses the Wikimedia Commons API and therefore requires an internet connection.
+## Population information
+A precise global count of individuals is unavailable for most species. The catalogue therefore uses cautious descriptive notes and does not invent numerical population estimates. Conservation status should be added only with a checked, species-specific authoritative assessment.
 
 ## Add a species
+Add a record to `insects.json` with:
+`id`, `common` (ru/it/en), `scientific`, `order`, `group`, `activity`, `activityLabel`, `habitat`, `diet`, `population`, `article`, `related`, `distribution`, `size`, and `emoji`.
 
-Add an object to `insects.json` with these fields:
+Allowed groups: `insect`, `arachnid`, `myriapod`, `crustacean`.
+Allowed activity values: `day`, `night`, `twilight`, `variable`.
 
-- `id`: unique lowercase identifier
-- `common`: `ru`, `it`, and `en` names
-- `scientific`: accepted scientific name
-- `order`: taxonomic order
-- `activity`: `day`, `night`, `twilight`, or `variable`
-- `activityLabel`: translated activity names
-- `habitat` and `diet`: descriptions in `ru`, `it`, and `en`
-- `emoji`: fallback symbol if a photograph is unavailable
+## Image licensing and verification
+Images are searched through Wikimedia Commons. Automated search results may be mislabeled or show a related species rather than the exact species. Verify the photograph and its license on the linked Commons page before using it in printed or educational materials. Replace any mismatched result with a manually checked image.
 
-## Image licensing
-
-Images are looked up at runtime from Wikimedia Commons. Always follow the license and attribution requirements shown on the linked file page. Search results are automated and should be checked for correct species identification before treating an image as authoritative.
-
-## Scope and accuracy
-
-This is the first starter edition, not a complete list of all insect species. The insect class contains an enormous number of described species, and taxonomy and common names vary by region. The catalogue should grow in carefully checked batches.
+## Scope
+This is an expanding educational catalogue, not an exhaustive list of arthropod diversity. Scientific names, taxonomy, regional common names and conservation assessments should be checked as the catalogue grows.
