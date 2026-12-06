@@ -1,14 +1,1178 @@
 [
-  {"id":"monarch","common":{"ru":"Бабочка монарх","it":"Farfalla monarca","en":"Monarch butterfly"},"scientific":"Danaus plexippus","order":"Lepidoptera","activity":"day","activityLabel":{"ru":"Дневная","it":"Diurna","en":"Day-active"},"habitat":{"ru":"Луга, поля, сады и открытые пространства Северной и Центральной Америки; мигрирует на большие расстояния.","it":"Prati, campi, giardini e spazi aperti del Nord e Centro America; compie lunghe migrazioni.","en":"Meadows, fields, gardens and open areas of North and Central America; famous for long migrations."},"diet":{"ru":"Гусеницы питаются листьями ваточника; взрослые бабочки — нектаром цветов.","it":"I bruchi mangiano foglie di asclepiade; gli adulti si nutrono di nettare.","en":"Caterpillars feed on milkweed leaves; adults drink flower nectar."},"emoji":"🦋"},
-  {"id":"honeybee","common":{"ru":"Медоносная пчела","it":"Ape mellifera","en":"Western honey bee"},"scientific":"Apis mellifera","order":"Hymenoptera","activity":"day","activityLabel":{"ru":"Дневная","it":"Diurna","en":"Day-active"},"habitat":{"ru":"Луга, сады, сельскохозяйственные угодья и лесные опушки; живёт колониями в ульях и дуплах.","it":"Prati, giardini, terreni agricoli e margini dei boschi; vive in colonie negli alveari e nelle cavità degli alberi.","en":"Meadows, gardens, farmland and woodland edges; colonies live in hives or tree cavities."},"diet":{"ru":"Нектар и пыльца цветов; мёд служит запасом пищи.","it":"Nettare e polline dei fiori; il miele è una riserva alimentare.","en":"Flower nectar and pollen; honey is stored as food."},"emoji":"🐝"},
-  {"id":"ladybird","common":{"ru":"Семиточечная божья коровка","it":"Coccinella a sette punti","en":"Seven-spot ladybird"},"scientific":"Coccinella septempunctata","order":"Coleoptera","activity":"day","activityLabel":{"ru":"Дневная","it":"Diurna","en":"Day-active"},"habitat":{"ru":"Сады, луга, поля, парки и другие места с растениями и колониями тли.","it":"Giardini, prati, campi, parchi e altri luoghi con vegetazione e colonie di afidi.","en":"Gardens, meadows, fields and parks where plants and aphid colonies are present."},"diet":{"ru":"В основном тля и другие мелкие мягкотелые насекомые.","it":"Soprattutto afidi e altri piccoli insetti dal corpo molle.","en":"Mainly aphids and other small, soft-bodied insects."},"emoji":"🐞"},
-  {"id":"dragonfly","common":{"ru":"Стрекоза плоская","it":"Libellula depressa","en":"Broad-bodied chaser"},"scientific":"Libellula depressa","order":"Odonata","activity":"day","activityLabel":{"ru":"Дневная","it":"Diurna","en":"Day-active"},"habitat":{"ru":"Пруды, озёра, канавы и другие стоячие или медленно текущие пресные воды.","it":"Stagni, laghi, fossati e altre acque dolci ferme o a lento scorrimento.","en":"Ponds, lakes, ditches and other still or slow-moving freshwater habitats."},"diet":{"ru":"Хищник: ловит комаров, мух и других мелких летающих насекомых.","it":"Predatrice: cattura zanzare, mosche e altri piccoli insetti volanti.","en":"A predator that catches mosquitoes, flies and other small flying insects."},"emoji":"🪰"},
-  {"id":"firefly","common":{"ru":"Светляк обыкновенный","it":"Lucciola comune","en":"Common glow-worm"},"scientific":"Lampyris noctiluca","order":"Coleoptera","activity":"night","activityLabel":{"ru":"Ночная","it":"Notturna","en":"Night-active"},"habitat":{"ru":"Влажные луга, сады, живые изгороди и лесные опушки; часто встречается в траве.","it":"Prati umidi, giardini, siepi e margini dei boschi; spesso si trova nell'erba.","en":"Damp meadows, gardens, hedgerows and woodland edges; often found in grass."},"diet":{"ru":"Личинки охотятся на улиток и слизней; взрослые особи питаются мало или совсем не питаются.","it":"Le larve cacciano lumache e limacce; gli adulti si nutrono poco o per nulla.","en":"Larvae prey on snails and slugs; adults feed little or not at all."},"emoji":"✨"},
-  {"id":"atlas-moth","common":{"ru":"Павлиноглазка атлас","it":"Falena atlante","en":"Atlas moth"},"scientific":"Attacus atlas","order":"Lepidoptera","activity":"night","activityLabel":{"ru":"Ночная","it":"Notturna","en":"Night-active"},"habitat":{"ru":"Тропические и субтропические леса Южной и Юго-Восточной Азии.","it":"Foreste tropicali e subtropicali dell'Asia meridionale e sud-orientale.","en":"Tropical and subtropical forests of South and Southeast Asia."},"diet":{"ru":"Гусеницы питаются листьями разных деревьев и кустарников; взрослые не питаются.","it":"I bruchi mangiano foglie di diversi alberi e arbusti; gli adulti non si alimentano.","en":"Caterpillars eat leaves of various trees and shrubs; adults do not feed."},"emoji":"🦋"},
-  {"id":"hawk-moth","common":{"ru":"Бражник винный","it":"Sfinge del galio","en":"Bedstraw hawk-moth"},"scientific":"Hyles gallii","order":"Lepidoptera","activity":"twilight","activityLabel":{"ru":"Сумеречная","it":"Crepuscolare","en":"Twilight-active"},"habitat":{"ru":"Опушки, пустоши, луга и сады; ареал охватывает части Европы, Азии и Северной Америки.","it":"Margini dei boschi, brughiere, prati e giardini; presente in parti dell'Europa, dell'Asia e del Nord America.","en":"Woodland edges, heathland, meadows and gardens across parts of Europe, Asia and North America."},"diet":{"ru":"Гусеницы едят листья кипрея и подмаренника; взрослые пьют нектар, часто зависая перед цветком.","it":"I bruchi mangiano foglie di epilobio e attaccamani; gli adulti bevono nettare librandosi davanti ai fiori.","en":"Caterpillars feed on fireweed and bedstraw; adults drink nectar while hovering at flowers."},"emoji":"🦋"},
-  {"id":"mosquito","common":{"ru":"Комар обыкновенный","it":"Zanzara comune","en":"Common house mosquito"},"scientific":"Culex pipiens","order":"Diptera","activity":"variable","activityLabel":{"ru":"Переменная","it":"Variabile","en":"Variable"},"habitat":{"ru":"Городские и сельские районы, особенно рядом со стоячей водой, где развиваются личинки.","it":"Aree urbane e rurali, soprattutto vicino ad acque stagnanti dove si sviluppano le larve.","en":"Urban and rural areas, especially near standing water where larvae develop."},"diet":{"ru":"Личинки фильтруют органические частицы в воде; самцы питаются нектаром, самки многих популяций также получают кровь для развития яиц.","it":"Le larve filtrano particelle organiche nell'acqua; i maschi bevono nettare e le femmine di molte popolazioni assumono anche sangue per sviluppare le uova.","en":"Larvae filter organic particles in water; males drink nectar, while females in many populations also take blood to develop eggs."},"emoji":"🦟"},
-  {"id":"housefly","common":{"ru":"Комнатная муха","it":"Mosca domestica","en":"Housefly"},"scientific":"Musca domestica","order":"Diptera","activity":"day","activityLabel":{"ru":"Преимущественно дневная","it":"Prevalentemente diurna","en":"Mostly day-active"},"habitat":{"ru":"Жилища людей, фермы, рынки и места, где доступны органические отходы и пища.","it":"Abitazioni, fattorie, mercati e luoghi con rifiuti organici e cibo accessibile.","en":"Homes, farms, markets and places where food and organic waste are available."},"diet":{"ru":"Разнообразная жидкая или размягчённая органическая пища.","it":"Alimenti organici liquidi o ammorbiditi di vario tipo.","en":"A wide range of liquid or softened organic food."},"emoji":"🪰"},
-  {"id":"cockroach","common":{"ru":"Рыжий таракан","it":"Blatta germanica","en":"German cockroach"},"scientific":"Blattella germanica","order":"Blattodea","activity":"night","activityLabel":{"ru":"Ночная","it":"Notturna","en":"Night-active"},"habitat":{"ru":"Преимущественно отапливаемые здания, кухни и другие тёплые места рядом с пищей и водой.","it":"Soprattutto edifici riscaldati, cucine e altri luoghi caldi vicini a cibo e acqua.","en":"Mainly heated buildings, kitchens and other warm places close to food and water."},"diet":{"ru":"Всеяден: пищевые остатки, крахмалистые продукты и многие органические материалы.","it":"Onnivora: avanzi di cibo, alimenti ricchi di amido e molti materiali organici.","en":"Omnivorous: food scraps, starchy foods and many other organic materials."},"emoji":"🪳"},
-  {"id":"praying-mantis","common":{"ru":"Богомол обыкновенный","it":"Mantide religiosa","en":"European mantis"},"scientific":"Mantis religiosa","order":"Mantodea","activity":"day","activityLabel":{"ru":"Дневная","it":"Diurna","en":"Day-active"},"habitat":{"ru":"Тёплые луга, кустарники, сады и поля с высокой травой.","it":"Prati caldi, arbusti, giardini e campi con erba alta.","en":"Warm meadows, shrubs, gardens and fields with tall grass."},"diet":{"ru":"Засадный хищник: ловит мух, кузнечиков, мотыльков и других членистоногих.","it":"Predatrice d'agguato: cattura mosche, cavallette, falene e altri artropodi.","en":"An ambush predator that catches flies, grasshoppers, moths and other arthropods."},"emoji":"🦗"},
-  {"id":"cricket","common":{"ru":"Полевой сверчок","it":"Grillo campestre","en":"Field cricket"},"scientific":"Gryllus campestris","order":"Orthoptera","activity":"twilight","activityLabel":{"ru":"Сумеречная","it":"Crepuscolare","en":"Twilight-active"},"habitat":{"ru":"Сухие солнечные луга, пастбища и открытые травянистые места с укрытиями.","it":"Prati soleggiati e asciutti, pascoli e aree erbose aperte con ripari.","en":"Dry sunny meadows, pastures and open grassy places with shelter."},"diet":{"ru":"Растительная пища, семена и мелкие беспозвоночные; рацион всеядный.","it":"Materiale vegetale, semi e piccoli invertebrati; la dieta è onnivora.","en":"Plant material, seeds and small invertebrates; the diet is omnivorous."},"emoji":"🦗"}
+  {
+    "id": "monarch",
+    "common": {
+      "ru": "Бабочка монарх",
+      "it": "Farfalla monarca",
+      "en": "Monarch butterfly"
+    },
+    "scientific": "Danaus plexippus",
+    "order": "Lepidoptera",
+    "activity": "day",
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "habitat": {
+      "ru": "Луга, поля, сады и открытые пространства Северной и Центральной Америки; мигрирует на большие расстояния.",
+      "it": "Prati, campi, giardini e spazi aperti del Nord e Centro America; compie lunghe migrazioni.",
+      "en": "Meadows, fields, gardens and open areas of North and Central America; famous for long migrations."
+    },
+    "diet": {
+      "ru": "Гусеницы питаются листьями ваточника; взрослые бабочки — нектаром цветов.",
+      "it": "I bruchi mangiano foglie di asclepiade; gli adulti si nutrono di nettare.",
+      "en": "Caterpillars feed on milkweed leaves; adults drink flower nectar."
+    },
+    "emoji": "🦋",
+    "group": "insect",
+    "population": {
+      "ru": "Мигрирующий вид; численность некоторых зимующих популяций заметно меняется между годами. Единого мирового подсчёта особей нет.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Мигрирующий вид; численность некоторых зимующих популяций заметно меняется между годами. Единого мирового подсчёта особей нет."
+    },
+    "article": {
+      "ru": "Миграция на тысячи километров и яркая окраска делают монарха одним из самых известных видов бабочек.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Миграция на тысячи километров и яркая окраска делают монарха одним из самых известных видов бабочек."
+    },
+    "related": "Другие виды рода Danaus: Danaus gilippus, Danaus chrysippus.",
+    "distribution": {
+      "ru": "Луга, поля, сады и открытые пространства Северной и Центральной Америки; мигрирует на большие расстояния.",
+      "it": "Prati, campi, giardini e spazi aperti del Nord e Centro America; compie lunghe migrazioni.",
+      "en": "Meadows, fields, gardens and open areas of North and Central America; famous for long migrations."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "honeybee",
+    "common": {
+      "ru": "Медоносная пчела",
+      "it": "Ape mellifera",
+      "en": "Western honey bee"
+    },
+    "scientific": "Apis mellifera",
+    "order": "Hymenoptera",
+    "activity": "day",
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "habitat": {
+      "ru": "Луга, сады, сельскохозяйственные угодья и лесные опушки; живёт колониями в ульях и дуплах.",
+      "it": "Prati, giardini, terreni agricoli e margini dei boschi; vive in colonie negli alveari e nelle cavità degli alberi.",
+      "en": "Meadows, gardens, farmland and woodland edges; colonies live in hives or tree cavities."
+    },
+    "diet": {
+      "ru": "Нектар и пыльца цветов; мёд служит запасом пищи.",
+      "it": "Nettare e polline dei fiori; il miele è una riserva alimentare.",
+      "en": "Flower nectar and pollen; honey is stored as food."
+    },
+    "emoji": "🐝",
+    "group": "insect",
+    "population": {
+      "ru": "Вид широко разводится человеком; численность диких и управляемых колоний различается по регионам. Глобального подсчёта особей нет.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Вид широко разводится человеком; численность диких и управляемых колоний различается по регионам. Глобального подсчёта особей нет."
+    },
+    "article": {
+      "ru": "Медоносные пчёлы живут общественными семьями с маткой, рабочими особями и трутнями; танец помогает сообщать о корме.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Медоносные пчёлы живут общественными семьями с маткой, рабочими особями и трутнями; танец помогает сообщать о корме."
+    },
+    "related": "Родственные виды: Apis cerana, Apis dorsata, Apis florea.",
+    "distribution": {
+      "ru": "Луга, сады, сельскохозяйственные угодья и лесные опушки; живёт колониями в ульях и дуплах.",
+      "it": "Prati, giardini, terreni agricoli e margini dei boschi; vive in colonie negli alveari e nelle cavità degli alberi.",
+      "en": "Meadows, gardens, farmland and woodland edges; colonies live in hives or tree cavities."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "ladybird",
+    "common": {
+      "ru": "Семиточечная божья коровка",
+      "it": "Coccinella a sette punti",
+      "en": "Seven-spot ladybird"
+    },
+    "scientific": "Coccinella septempunctata",
+    "order": "Coleoptera",
+    "activity": "day",
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "habitat": {
+      "ru": "Сады, луга, поля, парки и другие места с растениями и колониями тли.",
+      "it": "Giardini, prati, campi, parchi e altri luoghi con vegetazione e colonie di afidi.",
+      "en": "Gardens, meadows, fields and parks where plants and aphid colonies are present."
+    },
+    "diet": {
+      "ru": "В основном тля и другие мелкие мягкотелые насекомые.",
+      "it": "Soprattutto afidi e altri piccoli insetti dal corpo molle.",
+      "en": "Mainly aphids and other small, soft-bodied insects."
+    },
+    "emoji": "🐞",
+    "group": "insect",
+    "population": {
+      "ru": "Обычный и широко распространённый вид во многих частях Европы и Азии; локальная численность зависит от количества тли и сезона.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Обычный и широко распространённый вид во многих частях Европы и Азии; локальная численность зависит от количества тли и сезона."
+    },
+    "article": {
+      "ru": "И взрослые жуки, и личинки активно поедают тлю, поэтому божьи коровки полезны в садах.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "И взрослые жуки, и личинки активно поедают тлю, поэтому божьи коровки полезны в садах."
+    },
+    "related": "Другие божьи коровки: Adalia bipunctata, Harmonia axyridis, Coccinella undecimpunctata.",
+    "distribution": {
+      "ru": "Сады, луга, поля, парки и другие места с растениями и колониями тли.",
+      "it": "Giardini, prati, campi, parchi e altri luoghi con vegetazione e colonie di afidi.",
+      "en": "Gardens, meadows, fields and parks where plants and aphid colonies are present."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "dragonfly",
+    "common": {
+      "ru": "Стрекоза плоская",
+      "it": "Libellula depressa",
+      "en": "Broad-bodied chaser"
+    },
+    "scientific": "Libellula depressa",
+    "order": "Odonata",
+    "activity": "day",
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "habitat": {
+      "ru": "Пруды, озёра, канавы и другие стоячие или медленно текущие пресные воды.",
+      "it": "Stagni, laghi, fossati e altre acque dolci ferme o a lento scorrimento.",
+      "en": "Ponds, lakes, ditches and other still or slow-moving freshwater habitats."
+    },
+    "diet": {
+      "ru": "Хищник: ловит комаров, мух и других мелких летающих насекомых.",
+      "it": "Predatrice: cattura zanzare, mosche e altri piccoli insetti volanti.",
+      "en": "A predator that catches mosquitoes, flies and other small flying insects."
+    },
+    "emoji": "🪰",
+    "group": "insect",
+    "population": {
+      "ru": "Вид широко распространён в Европе; локальная численность зависит от состояния пресных водоёмов. Мировая численность не подсчитана.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Вид широко распространён в Европе; локальная численность зависит от состояния пресных водоёмов. Мировая численность не подсчитана."
+    },
+    "article": {
+      "ru": "Стрекозы большую часть жизни проводят в воде в виде личинок, а взрослые особи — быстрые воздушные хищники.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Стрекозы большую часть жизни проводят в воде в виде личинок, а взрослые особи — быстрые воздушные хищники."
+    },
+    "related": "Другие стрекозы: Anax imperator, Sympetrum striolatum, Aeshna cyanea.",
+    "distribution": {
+      "ru": "Пруды, озёра, канавы и другие стоячие или медленно текущие пресные воды.",
+      "it": "Stagni, laghi, fossati e altre acque dolci ferme o a lento scorrimento.",
+      "en": "Ponds, lakes, ditches and other still or slow-moving freshwater habitats."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "firefly",
+    "common": {
+      "ru": "Светляк обыкновенный",
+      "it": "Lucciola comune",
+      "en": "Common glow-worm"
+    },
+    "scientific": "Lampyris noctiluca",
+    "order": "Coleoptera",
+    "activity": "night",
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "habitat": {
+      "ru": "Влажные луга, сады, живые изгороди и лесные опушки; часто встречается в траве.",
+      "it": "Prati umidi, giardini, siepi e margini dei boschi; spesso si trova nell'erba.",
+      "en": "Damp meadows, gardens, hedgerows and woodland edges; often found in grass."
+    },
+    "diet": {
+      "ru": "Личинки охотятся на улиток и слизней; взрослые особи питаются мало или совсем не питаются.",
+      "it": "Le larve cacciano lumache e limacce; gli adulti si nutrono poco o per nulla.",
+      "en": "Larvae prey on snails and slugs; adults feed little or not at all."
+    },
+    "emoji": "✨",
+    "group": "insect",
+    "population": {
+      "ru": "Вид встречается в Европе и соседних регионах; численность локально зависит от влажных местообитаний и наличия улиток. Глобальный подсчёт отсутствует.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Вид встречается в Европе и соседних регионах; численность локально зависит от влажных местообитаний и наличия улиток. Глобальный подсчёт отсутствует."
+    },
+    "article": {
+      "ru": "Самки часто светятся, привлекая самцов; свечение создаётся химической реакцией в специальных органах.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Самки часто светятся, привлекая самцов; свечение создаётся химической реакцией в специальных органах."
+    },
+    "related": "Другие светляки: Lampyris iberica, Photinus pyralis, Luciola cruciata.",
+    "distribution": {
+      "ru": "Влажные луга, сады, живые изгороди и лесные опушки; часто встречается в траве.",
+      "it": "Prati umidi, giardini, siepi e margini dei boschi; spesso si trova nell'erba.",
+      "en": "Damp meadows, gardens, hedgerows and woodland edges; often found in grass."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "atlas-moth",
+    "common": {
+      "ru": "Павлиноглазка атлас",
+      "it": "Falena atlante",
+      "en": "Atlas moth"
+    },
+    "scientific": "Attacus atlas",
+    "order": "Lepidoptera",
+    "activity": "night",
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "habitat": {
+      "ru": "Тропические и субтропические леса Южной и Юго-Восточной Азии.",
+      "it": "Foreste tropicali e subtropicali dell'Asia meridionale e sud-orientale.",
+      "en": "Tropical and subtropical forests of South and Southeast Asia."
+    },
+    "diet": {
+      "ru": "Гусеницы питаются листьями разных деревьев и кустарников; взрослые не питаются.",
+      "it": "I bruchi mangiano foglie di diversi alberi e arbusti; gli adulti non si alimentano.",
+      "en": "Caterpillars eat leaves of various trees and shrubs; adults do not feed."
+    },
+    "emoji": "🦋",
+    "group": "insect",
+    "population": {
+      "ru": "Точные глобальные оценки численности отсутствуют; состояние популяций зависит от сохранности тропических лесов.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Точные глобальные оценки численности отсутствуют; состояние популяций зависит от сохранности тропических лесов."
+    },
+    "article": {
+      "ru": "Одна из крупнейших бабочек мира по площади крыльев. Взрослая особь живёт за счёт запасов, накопленных гусеницей.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Одна из крупнейших бабочек мира по площади крыльев. Взрослая особь живёт за счёт запасов, накопленных гусеницей."
+    },
+    "related": "Другие крупные ночные бабочки: Actias luna, Rothschildia aurota, Attacus lorquinii.",
+    "distribution": {
+      "ru": "Тропические и субтропические леса Южной и Юго-Восточной Азии.",
+      "it": "Foreste tropicali e subtropicali dell'Asia meridionale e sud-orientale.",
+      "en": "Tropical and subtropical forests of South and Southeast Asia."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "hawk-moth",
+    "common": {
+      "ru": "Бражник винный",
+      "it": "Sfinge del galio",
+      "en": "Bedstraw hawk-moth"
+    },
+    "scientific": "Hyles gallii",
+    "order": "Lepidoptera",
+    "activity": "twilight",
+    "activityLabel": {
+      "ru": "Сумеречная",
+      "it": "Crepuscolare",
+      "en": "Twilight-active"
+    },
+    "habitat": {
+      "ru": "Опушки, пустоши, луга и сады; ареал охватывает части Европы, Азии и Северной Америки.",
+      "it": "Margini dei boschi, brughiere, prati e giardini; presente in parti dell'Europa, dell'Asia e del Nord America.",
+      "en": "Woodland edges, heathland, meadows and gardens across parts of Europe, Asia and North America."
+    },
+    "diet": {
+      "ru": "Гусеницы едят листья кипрея и подмаренника; взрослые пьют нектар, часто зависая перед цветком.",
+      "it": "I bruchi mangiano foglie di epilobio e attaccamani; gli adulti bevono nettare librandosi davanti ai fiori.",
+      "en": "Caterpillars feed on fireweed and bedstraw; adults drink nectar while hovering at flowers."
+    },
+    "emoji": "🦋",
+    "group": "insect",
+    "population": {
+      "ru": "В пределах ареала встречается локально и сезонно; надёжного глобального подсчёта нет.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "В пределах ареала встречается локально и сезонно; надёжного глобального подсчёта нет."
+    },
+    "article": {
+      "ru": "Бражники способны зависать в воздухе у цветка, как колибри, и быстро пить нектар длинным хоботком.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Бражники способны зависать в воздухе у цветка, как колибри, и быстро пить нектар длинным хоботком."
+    },
+    "related": "Другие бражники: Agrius convolvuli, Macroglossum stellatarum, Sphinx ligustri.",
+    "distribution": {
+      "ru": "Опушки, пустоши, луга и сады; ареал охватывает части Европы, Азии и Северной Америки.",
+      "it": "Margini dei boschi, brughiere, prati e giardini; presente in parti dell'Europa, dell'Asia e del Nord America.",
+      "en": "Woodland edges, heathland, meadows and gardens across parts of Europe, Asia and North America."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "mosquito",
+    "common": {
+      "ru": "Комар обыкновенный",
+      "it": "Zanzara comune",
+      "en": "Common house mosquito"
+    },
+    "scientific": "Culex pipiens",
+    "order": "Diptera",
+    "activity": "variable",
+    "activityLabel": {
+      "ru": "Переменная",
+      "it": "Variabile",
+      "en": "Variable"
+    },
+    "habitat": {
+      "ru": "Городские и сельские районы, особенно рядом со стоячей водой, где развиваются личинки.",
+      "it": "Aree urbane e rurali, soprattutto vicino ad acque stagnanti dove si sviluppano le larve.",
+      "en": "Urban and rural areas, especially near standing water where larvae develop."
+    },
+    "diet": {
+      "ru": "Личинки фильтруют органические частицы в воде; самцы питаются нектаром, самки многих популяций также получают кровь для развития яиц.",
+      "it": "Le larve filtrano particelle organiche nell'acqua; i maschi bevono nettare e le femmine di molte popolazioni assumono anche sangue per sviluppare le uova.",
+      "en": "Larvae filter organic particles in water; males drink nectar, while females in many populations also take blood to develop eggs."
+    },
+    "emoji": "🦟",
+    "group": "insect",
+    "population": {
+      "ru": "Численность очень велика и меняется по сезонам и местам размножения; достоверного общего числа особей в мире нет.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Численность очень велика и меняется по сезонам и местам размножения; достоверного общего числа особей в мире нет."
+    },
+    "article": {
+      "ru": "Личинки развиваются в воде. Самцы не сосут кровь; кровь для образования яиц нужна самкам многих видов комаров.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Личинки развиваются в воде. Самцы не сосут кровь; кровь для образования яиц нужна самкам многих видов комаров."
+    },
+    "related": "Другие комары: Aedes aegypti, Anopheles gambiae, Aedes albopictus.",
+    "distribution": {
+      "ru": "Городские и сельские районы, особенно рядом со стоячей водой, где развиваются личинки.",
+      "it": "Aree urbane e rurali, soprattutto vicino ad acque stagnanti dove si sviluppano le larve.",
+      "en": "Urban and rural areas, especially near standing water where larvae develop."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "housefly",
+    "common": {
+      "ru": "Комнатная муха",
+      "it": "Mosca domestica",
+      "en": "Housefly"
+    },
+    "scientific": "Musca domestica",
+    "order": "Diptera",
+    "activity": "day",
+    "activityLabel": {
+      "ru": "Преимущественно дневная",
+      "it": "Prevalentemente diurna",
+      "en": "Mostly day-active"
+    },
+    "habitat": {
+      "ru": "Жилища людей, фермы, рынки и места, где доступны органические отходы и пища.",
+      "it": "Abitazioni, fattorie, mercati e luoghi con rifiuti organici e cibo accessibile.",
+      "en": "Homes, farms, markets and places where food and organic waste are available."
+    },
+    "diet": {
+      "ru": "Разнообразная жидкая или размягчённая органическая пища.",
+      "it": "Alimenti organici liquidi o ammorbiditi di vario tipo.",
+      "en": "A wide range of liquid or softened organic food."
+    },
+    "emoji": "🪰",
+    "group": "insect",
+    "population": {
+      "ru": "Космополитный и часто многочисленный вид рядом с человеком; численность резко меняется в зависимости от сезона и санитарных условий.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Космополитный и часто многочисленный вид рядом с человеком; численность резко меняется в зависимости от сезона и санитарных условий."
+    },
+    "article": {
+      "ru": "Муха пробует пищу лапками и размягчает твёрдую пищу пищеварительными жидкостями перед всасыванием.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Муха пробует пищу лапками и размягчает твёрдую пищу пищеварительными жидкостями перед всасыванием."
+    },
+    "related": "Другие мухи: Stomoxys calcitrans, Calliphora vicina, Lucilia sericata.",
+    "distribution": {
+      "ru": "Жилища людей, фермы, рынки и места, где доступны органические отходы и пища.",
+      "it": "Abitazioni, fattorie, mercati e luoghi con rifiuti organici e cibo accessibile.",
+      "en": "Homes, farms, markets and places where food and organic waste are available."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "cockroach",
+    "common": {
+      "ru": "Рыжий таракан",
+      "it": "Blatta germanica",
+      "en": "German cockroach"
+    },
+    "scientific": "Blattella germanica",
+    "order": "Blattodea",
+    "activity": "night",
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "habitat": {
+      "ru": "Преимущественно отапливаемые здания, кухни и другие тёплые места рядом с пищей и водой.",
+      "it": "Soprattutto edifici riscaldati, cucine e altri luoghi caldi vicini a cibo e acqua.",
+      "en": "Mainly heated buildings, kitchens and other warm places close to food and water."
+    },
+    "diet": {
+      "ru": "Всеяден: пищевые остатки, крахмалистые продукты и многие органические материалы.",
+      "it": "Onnivora: avanzi di cibo, alimenti ricchi di amido e molti materiali organici.",
+      "en": "Omnivorous: food scraps, starchy foods and many other organic materials."
+    },
+    "emoji": "🪳",
+    "group": "insect",
+    "population": {
+      "ru": "Широко распространённый синантропный вид; в зданиях может быть многочисленным. Глобальный подсчёт отсутствует.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Широко распространённый синантропный вид; в зданиях может быть многочисленным. Глобальный подсчёт отсутствует."
+    },
+    "article": {
+      "ru": "Рыжий таракан быстро размножается и тесно связан с жильём человека; в природе он встречается значительно реже.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Рыжий таракан быстро размножается и тесно связан с жильём человека; в природе он встречается значительно реже."
+    },
+    "related": "Другие тараканы: Periplaneta americana, Blatta orientalis, Supella longipalpa.",
+    "distribution": {
+      "ru": "Преимущественно отапливаемые здания, кухни и другие тёплые места рядом с пищей и водой.",
+      "it": "Soprattutto edifici riscaldati, cucine e altri luoghi caldi vicini a cibo e acqua.",
+      "en": "Mainly heated buildings, kitchens and other warm places close to food and water."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "praying-mantis",
+    "common": {
+      "ru": "Богомол обыкновенный",
+      "it": "Mantide religiosa",
+      "en": "European mantis"
+    },
+    "scientific": "Mantis religiosa",
+    "order": "Mantodea",
+    "activity": "day",
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "habitat": {
+      "ru": "Тёплые луга, кустарники, сады и поля с высокой травой.",
+      "it": "Prati caldi, arbusti, giardini e campi con erba alta.",
+      "en": "Warm meadows, shrubs, gardens and fields with tall grass."
+    },
+    "diet": {
+      "ru": "Засадный хищник: ловит мух, кузнечиков, мотыльков и других членистоногих.",
+      "it": "Predatrice d'agguato: cattura mosche, cavallette, falene e altri artropodi.",
+      "en": "An ambush predator that catches flies, grasshoppers, moths and other arthropods."
+    },
+    "emoji": "🦗",
+    "group": "insect",
+    "population": {
+      "ru": "Вид широко распространён в Старом Свете; локальная численность зависит от климата и растительности. Глобальная оценка отсутствует.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Вид широко распространён в Старом Свете; локальная численность зависит от климата и растительности. Глобальная оценка отсутствует."
+    },
+    "article": {
+      "ru": "Богомол поворачивает голову и использует передние хватательные ноги для молниеносного захвата добычи.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Богомол поворачивает голову и использует передние хватательные ноги для молниеносного захвата добычи."
+    },
+    "related": "Другие богомолы: Empusa pennata, Hierodula patellifera, Tenodera sinensis.",
+    "distribution": {
+      "ru": "Тёплые луга, кустарники, сады и поля с высокой травой.",
+      "it": "Prati caldi, arbusti, giardini e campi con erba alta.",
+      "en": "Warm meadows, shrubs, gardens and fields with tall grass."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "cricket",
+    "common": {
+      "ru": "Полевой сверчок",
+      "it": "Grillo campestre",
+      "en": "Field cricket"
+    },
+    "scientific": "Gryllus campestris",
+    "order": "Orthoptera",
+    "activity": "twilight",
+    "activityLabel": {
+      "ru": "Сумеречная",
+      "it": "Crepuscolare",
+      "en": "Twilight-active"
+    },
+    "habitat": {
+      "ru": "Сухие солнечные луга, пастбища и открытые травянистые места с укрытиями.",
+      "it": "Prati soleggiati e asciutti, pascoli e aree erbose aperte con ripari.",
+      "en": "Dry sunny meadows, pastures and open grassy places with shelter."
+    },
+    "diet": {
+      "ru": "Растительная пища, семена и мелкие беспозвоночные; рацион всеядный.",
+      "it": "Materiale vegetale, semi e piccoli invertebrati; la dieta è onnivora.",
+      "en": "Plant material, seeds and small invertebrates; the diet is omnivorous."
+    },
+    "emoji": "🦗",
+    "group": "insect",
+    "population": {
+      "ru": "Локально обычен в подходящих сухих лугах, но в некоторых странах сокращается из-за утраты местообитаний; глобального подсчёта нет.",
+      "it": "Non esiste una stima globale affidabile del numero di individui; le popolazioni variano secondo la regione e la stagione.",
+      "en": "Локально обычен в подходящих сухих лугах, но в некоторых странах сокращается из-за утраты местообитаний; глобального подсчёта нет."
+    },
+    "article": {
+      "ru": "Самцы стрекочут, потирая специальные участки передних крыльев; звук помогает привлекать самок.",
+      "it": "Questa specie ha adattamenti interessanti e svolge un ruolo nella rete ecologica del suo habitat.",
+      "en": "Самцы стрекочут, потирая специальные участки передних крыльев; звук помогает привлекать самок."
+    },
+    "related": "Другие сверчки: Acheta domesticus, Gryllus bimaculatus, Gryllotalpa gryllotalpa.",
+    "distribution": {
+      "ru": "Сухие солнечные луга, пастбища и открытые травянистые места с укрытиями.",
+      "it": "Prati soleggiati e asciutti, pascoli e aree erbose aperte con ripari.",
+      "en": "Dry sunny meadows, pastures and open grassy places with shelter."
+    },
+    "size": {
+      "ru": "Размер зависит от пола, возраста и географической популяции.",
+      "it": "Le dimensioni variano secondo sesso, età e popolazione geografica.",
+      "en": "Size varies with sex, age and geographic population."
+    }
+  },
+  {
+    "id": "paper-wasp",
+    "common": {
+      "ru": "Бумажная оса",
+      "it": "Polistes dominula",
+      "en": "European paper wasp"
+    },
+    "scientific": "Polistes dominula",
+    "order": "Hymenoptera",
+    "group": "insect",
+    "activity": "day",
+    "emoji": "🐝",
+    "habitat": {
+      "ru": "Сады, парки, луга и здания; строит открытые бумажные гнёзда под карнизами и на ветвях.",
+      "it": "Giardini, parchi, prati ed edifici; costruisce nidi cartacei aperti sotto grondaie e sui rami.",
+      "en": "Gardens, parks, meadows and buildings; builds open paper nests under eaves and on branches."
+    },
+    "diet": {
+      "ru": "Взрослые осы собирают нектар; личинок кормят пережёванными насекомыми и гусеницами.",
+      "it": "Gli adulti raccolgono nettare; le larve vengono nutrite con insetti e bruchi masticati.",
+      "en": "Adults collect nectar; larvae are fed chewed-up insects and caterpillars."
+    },
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Родственные виды: Polistes gallicus, Polistes nimpha, Polistes fuscatus.",
+    "distribution": {
+      "ru": "Сады, парки, луга и здания; строит открытые бумажные гнёзда под карнизами и на ветвях.",
+      "it": "Giardini, parchi, prati ed edifici; costruisce nidi cartacei aperti sotto grondaie e sui rami.",
+      "en": "Gardens, parks, meadows and buildings; builds open paper nests under eaves and on branches."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "european-wasp",
+    "common": {
+      "ru": "Оса обыкновенная",
+      "it": "Vespa comune",
+      "en": "Common wasp"
+    },
+    "scientific": "Vespula vulgaris",
+    "order": "Hymenoptera",
+    "group": "insect",
+    "activity": "day",
+    "emoji": "🐝",
+    "habitat": {
+      "ru": "Леса, сады, поля и населённые пункты; гнёзда часто находятся в земле или полостях.",
+      "it": "Boschi, giardini, campi e aree abitate; i nidi sono spesso nel terreno o in cavità.",
+      "en": "Woodlands, gardens, fields and settlements; nests are often underground or in cavities."
+    },
+    "diet": {
+      "ru": "Охотится на других насекомых; взрослые также питаются сладкими веществами, фруктами и нектаром.",
+      "it": "Caccia altri insetti; gli adulti consumano anche sostanze zuccherine, frutta e nettare.",
+      "en": "Hunts other insects; adults also eat sugary substances, fruit and nectar."
+    },
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Родственные виды: Vespula germanica, Vespula rufa, Dolichovespula media.",
+    "distribution": {
+      "ru": "Леса, сады, поля и населённые пункты; гнёзда часто находятся в земле или полостях.",
+      "it": "Boschi, giardini, campi e aree abitate; i nidi sono spesso nel terreno o in cavità.",
+      "en": "Woodlands, gardens, fields and settlements; nests are often underground or in cavities."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "european-hornet",
+    "common": {
+      "ru": "Шершень европейский",
+      "it": "Calabrone europeo",
+      "en": "European hornet"
+    },
+    "scientific": "Vespa crabro",
+    "order": "Hymenoptera",
+    "group": "insect",
+    "activity": "variable",
+    "emoji": "🐝",
+    "habitat": {
+      "ru": "Лесные опушки, парки, сады и старые деревья; гнёзда устраивает в дуплах и укрытых полостях.",
+      "it": "Margini dei boschi, parchi, giardini e alberi maturi; nidifica in cavità e luoghi riparati.",
+      "en": "Woodland edges, parks, gardens and mature trees; nests in cavities and sheltered spaces."
+    },
+    "diet": {
+      "ru": "Ловит мух и других насекомых; взрослые особи также питаются соком деревьев и сладкими плодами.",
+      "it": "Cattura mosche e altri insetti; gli adulti si nutrono anche di linfa e frutti maturi.",
+      "en": "Catches flies and other insects; adults also feed on tree sap and ripe fruit."
+    },
+    "activityLabel": {
+      "ru": "Переменная",
+      "it": "Variabile",
+      "en": "Variable"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Родственные виды: Vespa velutina, Vespa orientalis, Vespa mandarinia.",
+    "distribution": {
+      "ru": "Лесные опушки, парки, сады и старые деревья; гнёзда устраивает в дуплах и укрытых полостях.",
+      "it": "Margini dei boschi, parchi, giardini e alberi maturi; nidifica in cavità e luoghi riparati.",
+      "en": "Woodland edges, parks, gardens and mature trees; nests in cavities and sheltered spaces."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "buff-tailed-bumblebee",
+    "common": {
+      "ru": "Шмель земляной",
+      "it": "Bombo terrestre",
+      "en": "Buff-tailed bumblebee"
+    },
+    "scientific": "Bombus terrestris",
+    "order": "Hymenoptera",
+    "group": "insect",
+    "activity": "day",
+    "emoji": "🐝",
+    "habitat": {
+      "ru": "Луга, сады, поля и городские зелёные зоны; гнёзда часто устраивает под землёй.",
+      "it": "Prati, giardini, campi e aree verdi urbane; spesso nidifica sottoterra.",
+      "en": "Meadows, gardens, fields and urban green spaces; often nests underground."
+    },
+    "diet": {
+      "ru": "Питается нектаром и пыльцой, опыляет множество цветковых растений.",
+      "it": "Si nutre di nettare e polline e impollina molte piante da fiore.",
+      "en": "Feeds on nectar and pollen and pollinates many flowering plants."
+    },
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Другие шмели: Bombus lapidarius, Bombus pascuorum, Bombus hortorum.",
+    "distribution": {
+      "ru": "Луга, сады, поля и городские зелёные зоны; гнёзда часто устраивает под землёй.",
+      "it": "Prati, giardini, campi e aree verdi urbane; spesso nidifica sottoterra.",
+      "en": "Meadows, gardens, fields and urban green spaces; often nests underground."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "orb-weaver",
+    "common": {
+      "ru": "Паук-крестовик обыкновенный",
+      "it": "Araneus diadematus",
+      "en": "European garden spider"
+    },
+    "scientific": "Araneus diadematus",
+    "order": "Araneae",
+    "group": "arachnid",
+    "activity": "variable",
+    "emoji": "🕷️",
+    "habitat": {
+      "ru": "Сады, живые изгороди, лесные опушки и кустарники; плетёт круглую ловчую сеть.",
+      "it": "Giardini, siepi, margini dei boschi e arbusti; costruisce una tela orbicolare.",
+      "en": "Gardens, hedgerows, woodland edges and shrubs; spins a circular orb web."
+    },
+    "diet": {
+      "ru": "Ловит мух, комаров и других мелких летающих членистоногих.",
+      "it": "Cattura mosche, zanzare e altri piccoli artropodi volanti.",
+      "en": "Catches flies, mosquitoes and other small flying arthropods."
+    },
+    "activityLabel": {
+      "ru": "Переменная",
+      "it": "Variabile",
+      "en": "Variable"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Другие пауки-кругопряды: Araneus marmoreus, Argiope bruennichi, Larinioides cornutus.",
+    "distribution": {
+      "ru": "Сады, живые изгороди, лесные опушки и кустарники; плетёт круглую ловчую сеть.",
+      "it": "Giardini, siepi, margini dei boschi e arbusti; costruisce una tela orbicolare.",
+      "en": "Gardens, hedgerows, woodland edges and shrubs; spins a circular orb web."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "jumping-spider",
+    "common": {
+      "ru": "Паук-скакун",
+      "it": "Ragno saltatore",
+      "en": "Jumping spider"
+    },
+    "scientific": "Salticidae",
+    "order": "Araneae",
+    "group": "arachnid",
+    "activity": "day",
+    "emoji": "🕷️",
+    "habitat": {
+      "ru": "На растениях, стенах, коре деревьев и камнях; семейство встречается почти по всему миру.",
+      "it": "Su piante, muri, cortecce e rocce; la famiglia è diffusa in quasi tutto il mondo.",
+      "en": "On plants, walls, tree bark and rocks; the family occurs across most of the world."
+    },
+    "diet": {
+      "ru": "Активно выслеживает и ловит мелких насекомых и других пауков.",
+      "it": "Insegue e cattura attivamente piccoli insetti e altri ragni.",
+      "en": "Actively stalks and catches small insects and other spiders."
+    },
+    "activityLabel": {
+      "ru": "Дневная",
+      "it": "Diurna",
+      "en": "Day-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Известные скакуны: Salticus scenicus, Phidippus regius, Marpissa muscosa.",
+    "distribution": {
+      "ru": "На растениях, стенах, коре деревьев и камнях; семейство встречается почти по всему миру.",
+      "it": "Su piante, muri, cortecce e rocce; la famiglia è diffusa in quasi tutto il mondo.",
+      "en": "On plants, walls, tree bark and rocks; the family occurs across most of the world."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "scorpion",
+    "common": {
+      "ru": "Скорпион",
+      "it": "Scorpione",
+      "en": "Scorpion"
+    },
+    "scientific": "Scorpiones",
+    "order": "Scorpiones",
+    "group": "arachnid",
+    "activity": "night",
+    "emoji": "🦂",
+    "habitat": {
+      "ru": "Пустыни, степи, леса и тропические районы; многие виды прячутся днём под камнями и в норах.",
+      "it": "Deserti, steppe, foreste e regioni tropicali; molte specie si nascondono di giorno sotto pietre o in tane.",
+      "en": "Deserts, grasslands, forests and tropical regions; many species hide by day under stones or in burrows."
+    },
+    "diet": {
+      "ru": "Хищники, питаются насекомыми, пауками и другими мелкими беспозвоночными.",
+      "it": "Predatori che mangiano insetti, ragni e altri piccoli invertebrati.",
+      "en": "Predators that eat insects, spiders and other small invertebrates."
+    },
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Крупные группы скорпионов: Buthidae, Scorpionidae, Euscorpiidae.",
+    "distribution": {
+      "ru": "Пустыни, степи, леса и тропические районы; многие виды прячутся днём под камнями и в норах.",
+      "it": "Deserti, steppe, foreste e regioni tropicali; molte specie si nascondono di giorno sotto pietre o in tane.",
+      "en": "Deserts, grasslands, forests and tropical regions; many species hide by day under stones or in burrows."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "harvestman",
+    "common": {
+      "ru": "Сенокосец",
+      "it": "Opilione",
+      "en": "Harvestman"
+    },
+    "scientific": "Opiliones",
+    "order": "Opiliones",
+    "group": "arachnid",
+    "activity": "night",
+    "emoji": "🕷️",
+    "habitat": {
+      "ru": "Влажные леса, сады, подстилка, камни и стены; часто встречается в тенистых местах.",
+      "it": "Boschi umidi, giardini, lettiera, pietre e muri; frequenta spesso luoghi ombrosi.",
+      "en": "Damp woodlands, gardens, leaf litter, stones and walls; often found in shady places."
+    },
+    "diet": {
+      "ru": "Многие виды всеядны: едят мелких беспозвоночных, грибы и разлагающиеся остатки.",
+      "it": "Molte specie sono onnivore: mangiano piccoli invertebrati, funghi e materia in decomposizione.",
+      "en": "Many species are omnivores, eating small invertebrates, fungi and decaying matter."
+    },
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Другие сенокосцы: Phalangium opilio, Leiobunum rotundum, Mitopus morio.",
+    "distribution": {
+      "ru": "Влажные леса, сады, подстилка, камни и стены; часто встречается в тенистых местах.",
+      "it": "Boschi umidi, giardini, lettiera, pietre e muri; frequenta spesso luoghi ombrosi.",
+      "en": "Damp woodlands, gardens, leaf litter, stones and walls; often found in shady places."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "tick",
+    "common": {
+      "ru": "Клещ иксодовый",
+      "it": "Zecca dura",
+      "en": "Hard tick"
+    },
+    "scientific": "Ixodidae",
+    "order": "Ixodida",
+    "group": "arachnid",
+    "activity": "variable",
+    "emoji": "🕷️",
+    "habitat": {
+      "ru": "Трава, кустарники, лесная подстилка и места обитания животных; семейство включает множество видов.",
+      "it": "Erba, arbusti, lettiera forestale e ambienti frequentati da animali; la famiglia comprende molte specie.",
+      "en": "Grass, shrubs, forest litter and places used by animals; the family includes many species."
+    },
+    "diet": {
+      "ru": "Личинки, нимфы и взрослые особи питаются кровью позвоночных хозяев.",
+      "it": "Larve, ninfe e adulti si nutrono del sangue di ospiti vertebrati.",
+      "en": "Larvae, nymphs and adults feed on the blood of vertebrate hosts."
+    },
+    "activityLabel": {
+      "ru": "Переменная",
+      "it": "Variabile",
+      "en": "Variable"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Другие клещи: Ixodes ricinus, Ixodes scapularis, Dermacentor variabilis.",
+    "distribution": {
+      "ru": "Трава, кустарники, лесная подстилка и места обитания животных; семейство включает множество видов.",
+      "it": "Erba, arbusti, lettiera forestale e ambienti frequentati da animali; la famiglia comprende molte specie.",
+      "en": "Grass, shrubs, forest litter and places used by animals; the family includes many species."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "woodlouse",
+    "common": {
+      "ru": "Мокрица обыкновенная",
+      "it": "Porcellino di terra",
+      "en": "Common woodlouse"
+    },
+    "scientific": "Oniscus asellus",
+    "order": "Isopoda",
+    "group": "crustacean",
+    "activity": "night",
+    "emoji": "🪵",
+    "habitat": {
+      "ru": "Влажные места под камнями, брёвнами, горшками и опавшими листьями; часто встречается в садах.",
+      "it": "Luoghi umidi sotto pietre, tronchi, vasi e foglie cadute; comune nei giardini.",
+      "en": "Damp places under stones, logs, pots and fallen leaves; common in gardens."
+    },
+    "diet": {
+      "ru": "Питается разлагающимися листьями и другой мёртвой растительной органикой; помогает переработке веществ.",
+      "it": "Si nutre di foglie in decomposizione e altra materia vegetale morta; contribuisce al riciclo dei nutrienti.",
+      "en": "Feeds on decaying leaves and dead plant matter, helping recycle nutrients."
+    },
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Другие мокрицы: Armadillidium vulgare, Porcellio scaber, Philoscia muscorum.",
+    "distribution": {
+      "ru": "Влажные места под камнями, брёвнами, горшками и опавшими листьями; часто встречается в садах.",
+      "it": "Luoghi umidi sotto pietre, tronchi, vasi e foglie cadute; comune nei giardini.",
+      "en": "Damp places under stones, logs, pots and fallen leaves; common in gardens."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "centipede",
+    "common": {
+      "ru": "Мухоловка обыкновенная",
+      "it": "Scutigera coleottrata",
+      "en": "House centipede"
+    },
+    "scientific": "Scutigera coleoptrata",
+    "order": "Scutigeromorpha",
+    "group": "myriapod",
+    "activity": "night",
+    "emoji": "〰️",
+    "habitat": {
+      "ru": "Влажные укрытия, подвалы, ванные комнаты и тёплые места в домах; также живёт снаружи под камнями.",
+      "it": "Ripari umidi, cantine, bagni e luoghi caldi delle case; vive anche all'aperto sotto le pietre.",
+      "en": "Damp shelters, basements, bathrooms and warm indoor places; also lives outdoors under stones."
+    },
+    "diet": {
+      "ru": "Хищник, ловит мух, тараканов, чешуйниц, пауков и других мелких членистоногих.",
+      "it": "Predatrice di mosche, scarafaggi, pesciolini d'argento, ragni e altri piccoli artropodi.",
+      "en": "A predator of flies, cockroaches, silverfish, spiders and other small arthropods."
+    },
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Другие губоногие многоножки: Lithobius forficatus, Scolopendra cingulata, Geophilus flavus.",
+    "distribution": {
+      "ru": "Влажные укрытия, подвалы, ванные комнаты и тёплые места в домах; также живёт снаружи под камнями.",
+      "it": "Ripari umidi, cantine, bagni e luoghi caldi delle case; vive anche all'aperto sotto le pietre.",
+      "en": "Damp shelters, basements, bathrooms and warm indoor places; also lives outdoors under stones."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  },
+  {
+    "id": "millipede",
+    "common": {
+      "ru": "Кивсяк",
+      "it": "Millepiedi",
+      "en": "Millipede"
+    },
+    "scientific": "Diplopoda",
+    "order": "Diplopoda",
+    "group": "myriapod",
+    "activity": "night",
+    "emoji": "〰️",
+    "habitat": {
+      "ru": "Влажная почва, лесная подстилка, под камнями и гниющей древесиной.",
+      "it": "Suolo umido, lettiera forestale, sotto pietre e legno in decomposizione.",
+      "en": "Moist soil, leaf litter, under stones and decaying wood."
+    },
+    "diet": {
+      "ru": "В основном питается разлагающимися листьями и растительными остатками.",
+      "it": "Si nutre soprattutto di foglie in decomposizione e residui vegetali.",
+      "en": "Mainly feeds on decaying leaves and plant debris."
+    },
+    "activityLabel": {
+      "ru": "Ночная",
+      "it": "Notturna",
+      "en": "Night-active"
+    },
+    "population": {
+      "ru": "Надёжного глобального подсчёта особей нет. Численность зависит от региона, сезона и состояния местообитаний.",
+      "it": "Non esiste un conteggio globale affidabile; l'abbondanza varia secondo regione, stagione e habitat.",
+      "en": "No reliable global individual count is available; abundance varies by region, season and habitat."
+    },
+    "article": {
+      "ru": "Этот представитель членистоногих важен для своей экосистемы. Наблюдать за ним лучше в естественной среде, не разрушая укрытия и гнёзда.",
+      "it": "Questo artropode svolge un ruolo nel proprio ecosistema. È meglio osservarlo nel suo ambiente senza danneggiare rifugi o nidi.",
+      "en": "This arthropod plays a role in its ecosystem. Observe it in its natural habitat without damaging shelters or nests."
+    },
+    "related": "Другие многоножки: Glomeris marginata, Tachypodoiulus niger, Narceus americanus.",
+    "distribution": {
+      "ru": "Влажная почва, лесная подстилка, под камнями и гниющей древесиной.",
+      "it": "Suolo umido, lettiera forestale, sotto pietre e legno in decomposizione.",
+      "en": "Moist soil, leaf litter, under stones and decaying wood."
+    },
+    "size": {
+      "ru": "Размер зависит от вида, пола и возраста.",
+      "it": "Le dimensioni variano secondo specie, sesso ed età.",
+      "en": "Size varies by species, sex and age."
+    }
+  }
 ]
