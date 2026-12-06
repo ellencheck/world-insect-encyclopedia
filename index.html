@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the world of insects: names, habitats, diets and activity patterns in Russian, Italian, English and Latin.">
+  <meta name="theme-color" content="#102b35">
+  <title>World Insect Encyclopedia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="World Insect Encyclopedia home">
+      <span class="brand-mark">✳</span>
+      <span>WORLD <b>INSECT</b><small>ENCYCLOPEDIA</small></span>
+    </a>
+    <nav><a href="#explore">Explore</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A living catalogue of the little things</p>
+        <h1>A whole world<br>beneath our wings.</h1>
+        <p class="hero-text">Discover insects from every corner of the planet. Learn their names, habits and habitats in four languages.</p>
+        <a class="hero-link" href="#explore">Explore the collection <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a butterfly">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-bug">🦋</div>
+        <span class="art-note note-one">LEPIDOPTERA</span><span class="art-note note-two">01 / NATURE</span>
+      </div>
+      <div class="hero-bottom"><span>CURIOUS BY NATURE</span><span>01 — THE INSECT WORLD</span></div>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIELD GUIDE · FIRST EDITION</p><h2>Meet the inhabitants</h2></div>
+        <p class="section-intro">Search by name or browse by when an insect is most active.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Search names, species or habitats…" autocomplete="off"></label>
+        <label class="filter-label" for="activity-filter">ACTIVITY</label>
+        <select id="activity-filter">
+          <option value="all">All activity patterns</option>
+          <option value="day">Daytime</option>
+          <option value="night">Nighttime</option>
+          <option value="twilight">Twilight</option>
+          <option value="variable">Variable / other</option>
+        </select>
+      </div>
+      <div class="language-note"><span class="language-dot"></span> Names in <b>Русский</b>, <b>Italiano</b>, <b>English</b> and <b>Latin</b></div>
+      <div id="insect-grid" class="insect-grid" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>No insects match your search. Try another name or activity filter.</p>
+      <div class="collection-footer"><span id="result-count">Loading the collection…</span><span>MORE SPECIES WILL BE ADDED IN FUTURE EDITIONS</span></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div><p class="eyebrow">ABOUT THIS PROJECT</p><h2>Small creatures.<br>Infinite stories.</h2></div>
+      <p>This encyclopedia is a growing educational project. Each profile brings together common names, scientific classification, habitat, diet and activity. Species records and image credits will be expanded and checked as the collection grows.</p>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✳</span><span>WORLD <b>INSECT</b><small>ENCYCLOPEDIA</small></span></a><span>Made with curiosity · © 2026</span></footer>
+</body>
+</html>
